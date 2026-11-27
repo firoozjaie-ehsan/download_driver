@@ -150,7 +150,7 @@ if __name__ == "__main__":
     # download_chromedriver()
 
     # حالت 2: نسخه خاص
-    download_chromedriver(version="145.0.7632.117")
+    download_chromedriver(version="158.0.8127.88")
 
     # حالت 3: فقط major
-    # download_chromedriver(version="145")
+    # download_chromedriver(version="158")
